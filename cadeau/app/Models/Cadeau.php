@@ -42,4 +42,8 @@ class Cadeau extends Model
 		return $this->belongsToMany(Personne::class, 'Personne_Cadeau', 'id_cadeau', 'id_personne')
 					->withPivot('date_demande');
 	}
+	public function index()
+	{
+		return $this->hasMany(Cadeau::class, 'code_pays');
+	}
 }

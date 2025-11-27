@@ -46,4 +46,8 @@ class PersonneCadeau extends Model
 	{
 		return $this->belongsTo(Cadeau::class, 'id_cadeau');
 	}
+	public function index()
+	{
+		return $this->hasMany(Cadeau::class, 'code_pays');
+	}
 }

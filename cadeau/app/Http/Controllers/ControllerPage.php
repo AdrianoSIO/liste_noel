@@ -1,16 +1,20 @@
 <?php
 
 namespace App\Http\Controllers;
-
+use App\Models\cadeau;
 use Illuminate\Http\Request;
 
 class ControllerPage extends Controller
 {
-    public function show($page)
+    public function home($page)
     {
-        if (view()->exists($page)) {
-            return view($page);
-        }
-        abort(404);
+        
+            return view('home');
+            
     }
+    public function cadeau(){
+        $cadeaux = Cadeau::simplePaginate(10);
+        return view('pages.cadeau', compact('pages.cadeau'));
+    }
+    
 }

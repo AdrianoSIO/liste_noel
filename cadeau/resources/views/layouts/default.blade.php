@@ -1,11 +1,10 @@
 <!doctype html>
 <html lang="fr">
-
 <head>
  <meta charset="UTF-8">
  <meta name="viewport" content="width=device-width, initial-scale=.0">
 <title>Titre du document</title>
-<link rel="stylesheet" href="css/pico.sand.css" media="all">
+<link rel="stylesheet" href="css/pico.amber.css" media="all">
 </head>
 
  <body>
